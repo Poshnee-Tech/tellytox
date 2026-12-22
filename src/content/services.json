@@ -1,0 +1,878 @@
+{
+ "business-process-outsourcing": {
+  "slug": "business-process-outsourcing",
+  "title": "Business Process Outsourcing",
+  "blocks": [
+   {
+    "t": "images",
+    "items": [
+     "service-bpo-large"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Business Process Outsourcing",
+    "lvl": "h3"
+   },
+   {
+    "t": "html",
+    "html": "<p>At <strong>Tellytox</strong>, we see business process outsourcing not just as a way to reduce costs, but as a <strong>strategic growth accelerator</strong>. By working with us, businesses save up to <strong>65% on operational and HR expenses</strong>, all while enjoying service quality that’s not just reliable, but truly <strong>exceptional</strong>.</p><p>What makes Tellytox different is our <strong>dual strength</strong>—we’re both a BPO service provider and a <strong>digital marketing agency</strong>. This unique blend gives us the ability to view your prospects and customers from multiple perspectives, enabling smarter strategies and sharper execution.</p><p>Backed by <strong>cutting-edge infrastructure</strong> and <strong>innovative marketing solutions</strong>, Tellytox isn’t just your outsourcing partner—we’re your <strong>competitive edge</strong> in an ever-evolving market.</p>"
+   },
+   {
+    "t": "images",
+    "items": [
+     "p-5",
+     "p-6"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Our Services",
+    "lvl": "h2"
+   },
+   {
+    "t": "heading",
+    "text": "Outbound Call Center Services",
+    "lvl": "h2"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "n": "01",
+      "title": "Telemarketing",
+      "text": "At Tellytox, we connect you with prospects through powerful telemarketing campaigns that boost sales and keep customers engaged."
+     },
+     {
+      "n": "02",
+      "title": "Lead Generation",
+      "text": "Tellytox delivers high-quality leads, helping you grow your customer pipeline with consistency and reliability."
+     },
+     {
+      "n": "03",
+      "title": "Appointment Setting",
+      "text": "We secure meetings with decision-makers, turning prospects into real opportunities for your business."
+     },
+     {
+      "n": "04",
+      "title": "Live Transfer",
+      "text": "With Tellytox live transfers, your sales team connects instantly with qualified, ready-to-convert prospects."
+     },
+     {
+      "n": "05",
+      "title": "Surveys",
+      "text": "We provide customer insights through tailored surveys that reveal expectations, challenges, and opportunities."
+     },
+     {
+      "n": "06",
+      "title": "Follow-Ups",
+      "text": "Tellytox ensures consistent follow-ups so your prospects always feel valued and engaged."
+     }
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Inbound Call Center Services",
+    "lvl": "h2"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "n": "01",
+      "title": "General Inquiries",
+      "text": "Deliver instant information with professional support that reassures and impresses customers."
+     },
+     {
+      "n": "02",
+      "title": "Order Tracking",
+      "text": "Ensure smooth sales flow with accurate updates and customer-focused communication."
+     },
+     {
+      "n": "03",
+      "title": "Billing Inquiries",
+      "text": "Don't leave customers waiting for answers about their payments. We provide comprehensive support for all billing-related questions and concerns."
+     },
+     {
+      "n": "04",
+      "title": "Customer Support",
+      "text": "Address issues at the first sign of trouble. Our prompt response ensures problems are resolved before they impact customer relationships."
+     },
+     {
+      "n": "05",
+      "title": "Product Information",
+      "text": "Whether it's a service or product, prospects need comprehensive details. Our experienced representatives provide clear, helpful explanations tailored to your prospects' needs."
+     }
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Omni-Channel Contact Center",
+    "lvl": "h2"
+   },
+   {
+    "t": "html",
+    "html": "<p>Customers, both existing and prospective, leverage multiple communication channels, and businesses must evolve accordingly! At Poshnee, we boast the most sophisticated and comprehensive infrastructure to connect with customers through their preferred channels. We ensure that transitions between different platforms remain fluid, uninterrupted, and optimally tailored to each situation and client’s requirements. This encompasses simultaneous engagement through:</p><ul><li><strong>SMS</strong></li><li><strong>Voice Call</strong></li><li><strong>Email Chat</strong></li><li><strong>Web Chat</strong></li><li><strong>Social Media Platforms</strong></li></ul><p>In executing these services, we maintain strict adherence to all applicable consumer protection laws and regulations, including:</p><ul><li><strong>Telephone Consumer Protection Act (TCPA)</strong></li><li><strong>Do Not Call (DNC) Registry</strong></li><li><strong>Recording and Monitoring Calls With Consent</strong></li><li><strong>Payment Card Industry Data Security Standard (PCI-DSS)</strong></li><li><strong>Healthcare Insurance Portability and Accountability Act Compliance (HIPAA)</strong></li></ul>"
+   }
+  ],
+  "downloads": {
+   "title": "Download",
+   "items": [
+    "Our Business Profile",
+    "Our Documentaion"
+   ]
+  }
+ },
+ "staff-augmentation": {
+  "slug": "staff-augmentation",
+  "title": "Staff Augmentation",
+  "blocks": [
+   {
+    "t": "images",
+    "items": [
+     "service-staff-large"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Staff Augmentation",
+    "lvl": "h3"
+   },
+   {
+    "t": "html",
+    "html": "<p>Staff augmentation is a dynamic and versatile outsourcing solution where organizations strategically recruit external experts to temporarily bridge critical skill deficiencies within their existing teams. This innovative strategic approach empowers companies to rapidly and efficiently expand their workforce, incorporating highly specialized talent on-demand while maintaining complete operational flexibility, all without the long-term financial obligations and administrative complexities of permanent employment arrangements.</p>"
+   },
+   {
+    "t": "images",
+    "items": [
+     "p-5",
+     "p-6"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Expand Your IT Team to Accelerate Exponential Growth",
+    "lvl": "h2"
+   },
+   {
+    "t": "html",
+    "html": "<p></p><p>Struggling to identify the perfect talent for your critical IT initiatives? Our comprehensive Staff Augmentation services deliver immediate, on-demand access to highly skilled professionals across Software Development, Advanced Data Analytics, Strategic Digital Marketing, and numerous specialized domains.</p><p></p>"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "n": "01",
+      "title": "Extensive Talent Pool",
+      "text": "Gain access to highly specialized expertise unavailable in your local market. Our comprehensive network encompasses seasoned experts in front-end development, back-end architecture, full-stack solutions, mobile app development, advanced data science, strategic SEO, dynamic social media marketing, and countless other cutting-edge disciplines"
+     },
+     {
+      "n": "02",
+      "title": "Flexible Engagement Models",
+      "text": "Whether you require short-term or long-term contracts, or specialized project-based staffing solutions, we deliver meticulously tailored approaches that seamlessly integrate with your existing team structure. Scale up or down effortlessly and dynamically as business demands evolve and market conditions shift."
+     },
+     {
+      "n": "03",
+      "title": "Quick Deployment",
+      "text": "Our optimized and fast-track staffing methodology guarantees that new team members onboard seamlessly and achieve full productivity rapidly, ensuring your projects advance uninterrupted and remain aligned with strategic timelines."
+     },
+     {
+      "n": "04",
+      "title": "Cost Efficiency",
+      "text": "Augment your workforce with elite talent while eliminating the substantial overhead costs and administrative burdens associated with permanent hires. Pay exclusively for the specialized skills you require, when you need them. Our comprehensive analysis demonstrates that you could achieve savings of up to 62% through strategic outsourcing compared to maintaining an equivalent in-house team."
+     }
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Our Process",
+    "lvl": "h2"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "n": "01",
+      "title": "Requirements Gathering",
+      "text": "We commence by comprehensively understanding your distinctive project objectives, critical deadlines, specific technical requirements, and existing team dynamics to ensure optimal alignment."
+     },
+     {
+      "n": "02",
+      "title": "Talent Selection",
+      "text": "Our seasoned experts meticulously handpick exceptional candidates possessing the precise skills, extensive experience, and ideal cultural compatibility for seamless integration and collaboration with your current workforce."
+     },
+     {
+      "n": "03",
+      "title": "Strategic Onboarding",
+      "text": "New augmented team members undergo our comprehensive and accelerated onboarding process, rapidly acclimating to your established processes, proprietary tools, and collaborative workflows for immediate productivity."
+     },
+     {
+      "n": "04",
+      "title": "Continuous Support",
+      "text": "A dedicated account manager provides ongoing oversight, ensuring your augmented team maintains peak performance through regular progress monitoring, proactive communication, and swift issue resolution."
+     }
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Ready to Accelerate Your Business Growth?",
+    "lvl": "h2"
+   },
+   {
+    "t": "html",
+    "html": "<p><strong>Whether conquering ambitious projects or strategically bridging temporary expertise gaps, our comprehensive Staff Augmentation solutions provide the ultimate staffing agility to scale dynamically and innovate at unprecedented speed. Complete the form below and our dedicated staffing specialists will connect with you promptly.</strong></p>"
+   }
+  ],
+  "downloads": {
+   "title": "Download",
+   "items": [
+    "Our Business Profile",
+    "Our Documentaion"
+   ]
+  }
+ },
+ "aca-lead-generation": {
+  "slug": "aca-lead-generation",
+  "title": "ACA Lead Generation",
+  "blocks": [
+   {
+    "t": "images",
+    "items": [
+     "port4"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Target Your Market with Precision and Compliance.",
+    "lvl": "h3"
+   },
+   {
+    "t": "html",
+    "html": "<p>The Affordable Care Act market is vast and has specific enrollment windows. Cutting through the noise requires a targeted, compliant, and empathetic approach. Telly Tox BPO specializes in ACA lead generation, employing trained agents who expertly identify qualified individuals and families navigating their health insurance options. We don’t just provide contact lists; we deliver <strong>warm, interested prospects</strong> who are ready to discuss their plan choices, ensuring your agents spend time closing leads, not finding them.</p>"
+   },
+   {
+    "t": "images",
+    "items": [
+     "p-5",
+     "p-6"
+    ]
+   },
+   {
+    "t": "features",
+    "intro": "Key Bullet Points:",
+    "items": [
+     {
+      "title": "Targeted Demographics:",
+      "text": "Reach individuals and families based on income, life events, and geographic location."
+     },
+     {
+      "title": "Special Enrollment Period (SEP) Targeting:",
+      "text": "Capitalize on qualifying life events (marriage, birth, loss of coverage) year-round."
+     },
+     {
+      "title": "Compliant Messaging:",
+      "text": "All scripts and calls are rigorously designed to adhere to CMS and FTC regulations."
+     },
+     {
+      "title": "Real-Time Transfer & Appointment Setting:",
+      "text": "Connect directly with leads the moment they express interest."
+     }
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Our Streamlined Process for Quality ACA Leads",
+    "lvl": "h4"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "n": "01",
+      "title": "Strategy & Targeting",
+      "text": "We work with you to define your ideal customer profile and develop a compliant calling script tailored to resonate with your target audience's specific needs and concerns."
+     },
+     {
+      "n": "02",
+      "title": "Active Engagement & Screening",
+      "text": "Our certified agents make personalized, empathetic calls to pre-qualified lists. We confirm interest, eligibility, and the best method and time for your team to follow up."
+     },
+     {
+      "n": "03",
+      "title": "Qualified Lead Delivery",
+      "text": "We deliver hot leads directly to your agents via real-time transfer or scheduled appointment, complete with notes on the prospect’s needs and situation for a higher conversion rate."
+     }
+    ]
+   },
+   {
+    "t": "images",
+    "items": [
+     "slide3"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Why Partner with Telly Tox for ACA Leads?",
+    "lvl": "h4"
+   },
+   {
+    "t": "checks",
+    "items": [
+     "Our scalable model ensures you capitalize on the short Open Enrollment window and year-round SEPs with a consistent flow of leads.",
+     "Eliminate the cost and hassle of in-house hiring, training, and management. Pay for performance with a strategy focused on your return on investment.",
+     "Sleep easy knowing our processes are built on a foundation of strict regulatory adherence, protecting your brand from risk."
+    ]
+   }
+  ],
+  "downloads": {
+   "title": "Resource Center",
+   "items": [
+    "Our Compliance Brief",
+    "ACA Lead Gen Case Study"
+   ]
+  }
+ },
+ "medicare-enrollment": {
+  "slug": "medicare-enrollment",
+  "title": "Medicare Enrollment",
+  "blocks": [
+   {
+    "t": "images",
+    "items": [
+     "port4"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Maximize AEP with Confidence and Compliance.",
+    "lvl": "h3"
+   },
+   {
+    "t": "html",
+    "html": "<p>The Medicare Annual Enrollment Period (AEP) is a critical revenue window that demands precision, expertise, and unwavering regulatory adherence. Telly Tox BPO is your expert partner in this space. Our agents are rigorously trained on CMS rules, ensuring every interaction is compliant and effective. We don’t just generate calls; we conduct educated, needs-based conversations to identify eligible seniors interested in Medicare Advantage, Supplement, and Part D plans, setting your agents up for successful, stress-free enrollments.</p>"
+   },
+   {
+    "t": "images",
+    "items": [
+     "p-5",
+     "p-6"
+    ]
+   },
+   {
+    "t": "features",
+    "intro": null,
+    "items": [
+     {
+      "title": "CMS-Compliant Scripting & Calling:",
+      "text": "Every word we say is vetted to protect your carrier appointments and avoid penalties."
+     },
+     {
+      "title": "Needs-Based Qualification:",
+      "text": "We go beyond simple list dialing to find seniors whose healthcare needs align with your plans."
+     },
+     {
+      "title": "AEP & OEP Focus:",
+      "text": "We scale operations to maximize the Annual and Open Enrollment Periods, driving volume when it matters most."
+     },
+     {
+      "title": "Seamless Appointment Setting:",
+      "text": "We book directly into your calendar, providing detailed notes on the prospect’s needs and questions."
+     }
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Our Compliant Process for Medicare Enrollment Growth.",
+    "lvl": "h4"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "n": "01",
+      "title": "Compliance Framework & Agent Certification",
+      "text": "Before any call is made, we build a compliant strategy and certify all agents on your specific plans and the latest CMS marketing guidelines to mitigate risk."
+     },
+     {
+      "n": "02",
+      "title": "Educated Consumer Engagement",
+      "text": "Our agents engage in consultative conversations to educate seniors on their options, identify potential savings, and determine if a plan review is desired."
+     },
+     {
+      "n": "03",
+      "title": "Warm Hand-Off to Licensed Agent",
+      "text": "Highly interested and qualified prospects are transferred in real-time to your licensed agent for plan-specific discussion and enrollment, ensuring no momentum is lost."
+     }
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Why Partner with Telly Tox for Medicare?",
+    "lvl": "h4"
+   },
+   {
+    "t": "checks",
+    "items": [
+     "Our strict adherence to CMS rules safeguards your carrier contracts and avoids costly fines, allowing you to grow with peace of mind.",
+     "Empower your agents to do what they do best—close enrollments. We handle the time-consuming prospecting and initial qualification.",
+     "Leverage our flexible infrastructure to instantly scale your outreach during AEP without the cost of hiring and training temporary staff."
+    ]
+   }
+  ],
+  "downloads": {
+   "title": "Download",
+   "items": [
+    "Our Business Profile",
+    "Our Documentaion"
+   ]
+  }
+ },
+ "final-expense-insurance-leads": {
+  "slug": "final-expense-insurance-leads",
+  "title": "Final Expense Insurance Leads",
+  "blocks": [
+   {
+    "t": "images",
+    "items": [
+     "port4"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Deliver Comfort and Security to Those Who Need It Most.",
+    "lvl": "h3"
+   },
+   {
+    "t": "html",
+    "html": "<p>The Final Expense market requires a unique blend of empathy, trust, and precision. Telly Tox BPO specializes in connecting insurance agencies with seniors and families actively looking to alleviate the future financial burden on their loved ones. Our agents are trained in compassionate communication, focusing on understanding needs rather than making a hard sell. We generate <strong>pre-screened, interested leads</strong> who acknowledge the need for coverage and are ready to speak with a licensed agent, dramatically increasing your appointment show-rate and closing ratio.</p>"
+   },
+   {
+    "t": "images",
+    "items": [
+     "p-5",
+     "p-6"
+    ]
+   },
+   {
+    "t": "features",
+    "intro": "Key Bullet Points:",
+    "items": [
+     {
+      "title": "Empathetic Lead Engagement:",
+      "text": "Our script and training focus on listening and building trust, not pressure."
+     },
+     {
+      "title": "Pre-Qualification:",
+      "text": "We confirm interest and basic eligibility, ensuring you only pay for leads that meet your criteria."
+     },
+     {
+      "title": "Prime Time Calling:",
+      "text": "Strategic call times to reach your demographic when they are most receptive."
+     },
+     {
+      "title": "Flexible Delivery:",
+      "text": "Receive leads via real-time transfer, scheduled appointment, or daily detailed lead sheets."
+     }
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Our Ethical Process for Quality Final Expense Leads.",
+    "lvl": "h4"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "n": "01",
+      "title": "Compassionate Scripting & Training",
+      "text": "We develop a respectful, consultative script focused on empathy. Our agents undergo specialized training to handle sensitive conversations with care and build genuine rapport."
+     },
+     {
+      "n": "02",
+      "title": "Needs-Based Screening & Qualification",
+      "text": "Agents engage in meaningful dialogue to identify genuine interest and need. We qualify based on your specific parameters, setting the stage for a successful agent follow-up."
+     },
+     {
+      "n": "03",
+      "title": "Scheduled Appointment",
+      "text": "The prospect is seamlessly transferred to your licensed agent while the conversation is still warm, or a specific appointment is booked in your calendar."
+     }
+    ]
+   },
+   {
+    "t": "html",
+    "html": "<p>Conveniently predominate revolutionary quality vectors through future-proof manufactured products. Objectively envisioneer high in convergence through collaborative networks. Interactively generate B2C tailers for business data restore fully researched relationships through</p>"
+   },
+   {
+    "t": "heading",
+    "text": "Why Choose Telly Tox for Final Expense Leads?",
+    "lvl": "h4"
+   },
+   {
+    "t": "checks",
+    "items": [
+     "Empathy converts. Our compassionate approach results in leads who are more receptive, informed, and ready to have a serious conversation with your agents.",
+     "We represent your agency with the utmost professionalism and respect, ensuring every interaction positively reflects your brand values.",
+     "Ramp up your lead volume predictably to match your agents' capacity, ensuring no one on your team runs out of opportunities to close."
+    ]
+   }
+  ],
+  "downloads": {
+   "title": "Download",
+   "items": [
+    "Our Business Profile",
+    "Our Documentaion"
+   ]
+  }
+ },
+ "mva-lead-generation": {
+  "slug": "mva-lead-generation",
+  "title": "MVA Lead Generation",
+  "blocks": [
+   {
+    "t": "images",
+    "items": [
+     "port4"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Convert Accident Victims into valuable Clients.",
+    "lvl": "h3"
+   },
+   {
+    "t": "html",
+    "html": "<p>In the competitive personal injury field, speed and empathy are critical. Telly Tox BPO specializes in MVA lead generation, connecting law firms with individuals immediately after an accident when they need guidance most. Our trained agents make timely, compassionate calls to pre-identified potential clients, verifying their situation and securing explicit consent to be contacted by your firm. We deliver <strong>warm, responsive leads</strong> directly to your intake specialists, drastically increasing your case sign-up rate and maximizing your marketing ROI.</p>"
+   },
+   {
+    "t": "images",
+    "items": [
+     "p-5",
+     "p-6"
+    ]
+   },
+   {
+    "t": "features",
+    "intro": null,
+    "items": [
+     {
+      "title": "Immediate Response:",
+      "text": "We reach out quickly after an accident, when the need for legal counsel is highest."
+     },
+     {
+      "title": "TCPA-Compliant Consent:",
+      "text": "Our process prioritizes obtaining clear, recorded consent for your firm to contact them, protecting you from liability."
+     },
+     {
+      "title": "Multi-Point Verification:",
+      "text": "We confirm key case details (accident date, injuries, other drivers) to ensure lead quality and viability."
+     },
+     {
+      "title": "Real-Time Transfer & Lead Sheets:",
+      "text": "Choose instant transfer to your intake team or receive detailed daily lead reports for follow-up."
+     }
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Our Efficient Process for Quality MVA Leads.",
+    "lvl": "h4"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "n": "01",
+      "title": "Rapid List Acquisition & Scrubbing",
+      "text": "We quickly acquire and scrub fresh data against the National Do Not Call Registry (where applicable) to identify recent accident victims, ensuring timely contact."
+     },
+     {
+      "n": "02",
+      "title": "Compassionate Engagement & Consent Capture",
+      "text": "Our agents make empathetic calls to verify the accident, express concern, and secure explicit verbal permission for your law firm to contact them immediately."
+     },
+     {
+      "n": "03",
+      "title": "Instant Firm Connection",
+      "text": "The qualified and consented lead is patched through live to your intake team or an appointment is scheduled, ensuring a seamless and immediate connection."
+     }
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Why Choose Telly Tox for MVA Leads?",
+    "lvl": "h4"
+   },
+   {
+    "t": "checks",
+    "items": [
+     "Our leads are warmed up and expecting your call. This results in more productive intake conversations and a significantly higher conversion rate from lead to signed client.",
+     "Our strict adherence to TCPA guidelines and focus on expressed consent protects your firm from costly fines and lawsuits.",
+     "Pay only for leads that meet your specific criteria. Our performance-based model ensures your budget is spent on actual case opportunities, not unqualified calls."
+    ]
+   }
+  ],
+  "downloads": {
+   "title": "Download",
+   "items": [
+    "Our Business Profile",
+    "Our Documentaion"
+   ]
+  }
+ },
+ "app-development": {
+  "slug": "app-development",
+  "title": "App Development",
+  "blocks": [
+   {
+    "t": "images",
+    "items": [
+     "service-app-large"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Mobile App Development",
+    "lvl": "h3"
+   },
+   {
+    "t": "html",
+    "html": "<p>Mobile App Development represents the comprehensive process of conceptualizing, designing, and constructing sophisticated software applications specifically engineered for mobile devices including smartphones and tablets. This intricate discipline involves creating intuitive, highly functional applications optimized for leading platforms such as iOS and Android, with strategic emphasis on superior performance, seamless usability, and robust security protocols to precisely fulfill specific user requirements and exceed market expectations.</p><p>At Tellytox, we develop cutting-edge, feature-rich applications across both native and cross-platform environments. Whether targeting iOS or Android ecosystems, we meticulously optimize the architecture and design of your mobile application, ensuring strict compliance with the latest technological standards and industry best practices. We deeply understand the critical importance of visually captivating graphics and intuitive user interfaces that drive engagement.</p><p>Our seasoned app development specialists ensure every application we craft delivers a premium user experience that is visually stunning, effortlessly navigable, and accessible to diverse user demographics. Through our comprehensive development approach, we create applications that not only meet but exceed modern mobile standards while providing exceptional functionality and aesthetic appeal.</p>"
+   },
+   {
+    "t": "images",
+    "items": [
+     "mobile-app-1",
+     "search-engine-optimization1"
+    ]
+   },
+   {
+    "t": "features",
+    "intro": null,
+    "items": [
+     {
+      "title": "1. Exploring & Strategizing the Concept",
+      "text": "Every groundbreaking app begins with a transformative idea—a game-changing vision. Our initial phase involves meticulously analyzing your concept and crafting a comprehensive strategy to maximize its potential impact. You maintain complete control over devising the perfect product strategy for your application. We enhance and amplify your original vision, ensuring it materializes as dynamically as you initially conceived."
+     },
+     {
+      "title": "2. Designing Exceptional UI/UX",
+      "text": "While innovative ideas provide the foundation, superior design determines an app’s ultimate success or failure. Creating an outstanding user experience, incorporating captivating visuals, and implementing essential feature sets consistently remains our paramount priority and core focus."
+     },
+     {
+      "title": "3. Comprehensive Development Process",
+      "text": "This represents the crucial execution phase where we deliver the first functional prototype, breathing life into all designs and features. Following prototype completion, we develop the comprehensive application with its complete feature ecosystem and advanced functionalities. We rigorously test and retest the application, eliminating all bugs and ensuring seamless performance across all major devices and operating systems."
+     },
+     {
+      "title": "4. Strategic Store Launch & Scaling",
+      "text": "Upon completion, we launch your application across all major app stores and platforms. From optimizing your app store presence to implementing targeted marketing strategies, we manage every aspect comprehensively. Our satisfaction depends entirely on your success. Once your app goes live, we strategically plan the next evolutionary phase: intelligent scaling. This encompasses developing enhanced user engagement tactics, creating additional innovative features, and preparing comprehensive roadmaps for future releases."
+     }
+    ]
+   }
+  ],
+  "downloads": {
+   "title": "Download",
+   "items": [
+    "Our Business Profile",
+    "Our Documentaion"
+   ]
+  }
+ },
+ "search-engine-optimization": {
+  "slug": "search-engine-optimization",
+  "title": "Search Engine Optimization",
+  "blocks": [
+   {
+    "t": "images",
+    "items": [
+     "service-seo-large"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Search Engine Optimization",
+    "lvl": "h3"
+   },
+   {
+    "t": "html",
+    "html": "<p>Search Engine Optimization (SEO) represents the strategic practice of systematically optimizing websites to dramatically enhance their visibility and prominence on major search engines like Google. Through meticulous improvement of content quality, structural architecture, and technical performance elements, SEO endeavors to substantially increase organic, unpaid traffic flow to websites, enabling them to achieve superior rankings for highly relevant and valuable search terms.             </p><p></p><p>With approximately 1.7 billion websites populating the internet—400 million actively competing for attention—the digital landscape presents formidable challenges. Consider this: Google processes a staggering 3.8 million searches per minute, culminating in 5.6 billion daily searches. How do you strategically position your website to penetrate this overwhelming noise and capture meaningful attention? How many high-quality articles must you consistently produce? How many specialized employees will you need to recruit for content creation, strategic marketing, and comprehensive website management, and for what duration?</p><p>In-house teams represent substantial financial burdens on your company’s resources; additionally, you’ll need to invest considerable time and money training them to deliver your desired outcomes. But how exactly will you accomplish that transformation? Achieving digital recognition is neither effortless nor suitable for inexperienced practitioners. You require seasoned experts who intimately understand every nuance of Google’s complex ecosystem and possess the sophisticated expertise to elevate your website to premier rankings by masterfully navigating the intricate algorithms and advanced crawling mechanisms that determine search success</p><p></p>"
+   },
+   {
+    "t": "images",
+    "items": [
+     "search-engine-optimization1",
+     "social-media-marketing-1"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "At Tellytox, we maintain a specialized, dedicated team exclusively focused on dramatically elevating your organic rankings on Google through comprehensive Search Engine Optimization, utilizing the following advanced techniques:",
+    "lvl": "h4"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "n": "01",
+      "title": "Keyword",
+      "text": "Keyword optimization to attract searchers & search engines"
+     },
+     {
+      "n": "02",
+      "title": "Comprehensive, Well-Researched Content",
+      "text": "That definitively addresses and resolves searchers' specific queries and pain points"
+     },
+     {
+      "n": "03",
+      "title": "Enhanced Crawl Accessibility",
+      "text": "Enabling search engines to thoroughly examine and index your website's complete architecture"
+     },
+     {
+      "n": "04",
+      "title": "Lightning-Fast Load Speeds",
+      "text": "And compelling User Interface (UI) design to deliver exceptional User Experience (UX) that captivates visitors"
+     },
+     {
+      "n": "05",
+      "title": "Persuasive, Authority-Building",
+      "text": "Content that naturally earns valuable hyperlinks, social shares, credible citations, and widespread amplification"
+     },
+     {
+      "n": "06",
+      "title": "Thumb-Stopping Titles, Concise URLs",
+      "text": "And irresistibly captivating meta descriptions engineered to maximize click-through rates and engagement"
+     }
+    ]
+   }
+  ],
+  "downloads": {
+   "title": "Download",
+   "items": [
+    "Our Business Profile",
+    "Our Documentaion"
+   ]
+  }
+ },
+ "social-media-marketing": {
+  "slug": "social-media-marketing",
+  "title": "Social Media Marketing",
+  "blocks": [
+   {
+    "t": "images",
+    "items": [
+     "service-social-large"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Social Media Marketing",
+    "lvl": "h3"
+   },
+   {
+    "t": "html",
+    "html": "<p>Social media represents an extraordinarily powerful and indispensable tool for modern businesses, particularly for healthcare services. Audiences actively seek valuable and trustworthy content, which positions you perfectly to deliver precisely what they need—comprehensive awareness campaigns, strategic misinformation combat, expert responses to domain-specific inquiries, and authoritative guidance. With a robust social media presence, your reach can expand exponentially, achieving remarkable growth without relying on costly paid advertising campaigns.</p><p>For example, implementing a sophisticated organic targeting strategy exclusively through Instagram’s direct messaging enabled San Francisco-based The Costa Group to secure over $750,000 in real estate transactions. Beyond Instagram, platforms like Facebook, Twitter, LinkedIn, YouTube, and emerging networks offer tremendous potential. When executed through a cohesive, integrated strategic approach, social media marketing alone can dramatically transform your revenue trajectory and establish market dominance</p>"
+   },
+   {
+    "t": "images",
+    "items": [
+     "social-media-marketing-1",
+     "content-1"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Our strategy consists of three simple steps.",
+    "lvl": "h4"
+   },
+   {
+    "t": "features",
+    "intro": null,
+    "items": [
+     {
+      "title": "Bespoke Social Media Strategy",
+      "text": "Not all businesses are identical—and neither are their target audiences. We craft a meticulously tailored strategy founded on your distinctive business model and your audience’s behavioral patterns. Collaborating seamlessly with cross-functional teams—sales, marketing, and design—we develop a comprehensive, results-driven action plan engineered for exceptional success."
+     },
+     {
+      "title": "Attracting High-Value Prospects",
+      "text": "We masterfully transform your brand enthusiasts into devoted, loyal customers through engaging, responsive, credible, and captivating social media interactions. We delve deep into your potential audiences’ psychological motivations, strategically optimize posts, hashtags, mentions, and stories, and create compelling reasons for audiences to actively follow and engage with your brand."
+     },
+     {
+      "title": "Retaining Valuable Customers",
+      "text": "While pursuing new prospects, we never lose focus on nurturing your existing customer base. Customer retention forms a fundamental pillar of our comprehensive social media strategy. From delivering prompt, meaningful responses to empowering customers to become proud brand advocates, we meticulously cultivate every relationship and ensure lasting loyalty."
+     },
+     {
+      "title": "Data-Driven Analysis",
+      "text": "We operate with unwavering data-driven precision and analytical rigor. We continuously monitor performance metrics, assess strategic effectiveness, and evaluate which tactics generate optimal results versus those requiring refinement. Based on actionable insights and comprehensive performance analytics, we systematically enhance our processes, optimize our strategy, and realign key messaging for maximum impact and sustained growt"
+     }
+    ]
+   }
+  ],
+  "downloads": {
+   "title": "Download",
+   "items": [
+    "Our Business Profile",
+    "Our Documentaion"
+   ]
+  }
+ },
+ "content-marketing": {
+  "slug": "content-marketing",
+  "title": "Content Marketing",
+  "blocks": [
+   {
+    "t": "images",
+    "items": [
+     "service-content-large"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Content Marketing",
+    "lvl": "h3"
+   },
+   {
+    "t": "html",
+    "html": "<p>Millions of articles, blogs, social media posts, whitepapers, and business publications flood the digital landscape monthly, yet surprisingly few achieve the recognition they deserve, despite websites overflowing with valuable content. The culprit? Inadequate marketing and advertising strategies. Regardless of how innovative your business concept is, how exceptional your products are, or how substantially you invest in promotional activities, without the right strategic approach, your enterprise will remain stagnant. Revenue growth? That becomes an impossible dream.</p>"
+   },
+   {
+    "t": "images",
+    "items": [
+     "content-1",
+     "p-6"
+    ]
+   },
+   {
+    "t": "heading",
+    "text": "Our strategy consists of three simple steps.",
+    "lvl": "h2"
+   },
+   {
+    "t": "cards",
+    "items": [
+     {
+      "n": "01",
+      "title": "Create",
+      "text": "Customers must be captivated by your compelling narrative before they invest in your products or services. As Simon Sinek eloquently states, \"people don't buy what you do; they buy why you do it. And what you do simply proves what you believe.\" We embrace this philosophy wholeheartedly; harnessing the transformative power of storytelling, we craft extraordinary brand narratives that resonate deeply. We accomplish this by developing captivating: Blog Posts Website Content Articles Landing Pages"
+     },
+     {
+      "n": "02",
+      "title": "Promote",
+      "text": "Promoting content transcends mere social media posting; we deliver comprehensive strategic amplification. We help you connect with high-potential clients, understand their mindset, address their critical pain points, and motivate them to take the specific actions that drive your business objectives. We amplify your content through: Newsletters EBooks Whitepapers Video Marketing Social Media Posts"
+     },
+     {
+      "n": "03",
+      "title": "Measure",
+      "text": "We never abandon our clients with unfinished outcomes after content promotion. Instead, we remain actively engaged, rigorously evaluating our performance, comprehensively assessing sales funnel effectiveness, meticulously quantifying lead quality, and ensuring we exceed all Key Performance Indicators you've established. When results fall short of expectations, we strategically refine our approach, continuously optimizing until we achieve your desired objectives and deliver exceptional, measurable results."
+     }
+    ]
+   }
+  ],
+  "downloads": {
+   "title": "Download",
+   "items": [
+    "Our Business Profile",
+    "Our Documentaion"
+   ]
+  }
+ }
+}
