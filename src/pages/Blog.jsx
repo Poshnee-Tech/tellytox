@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { ArrowLeft, ArrowRight, ArrowUpRight, CalendarDays, Clock, Search, UserRound } from 'lucide-react'
+import { ArrowLeft, ArrowRight, CalendarDays, Clock, Search, UserRound } from 'lucide-react'
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import Img from '../components/Img'
 import RichText from '../components/RichText'
@@ -25,26 +25,26 @@ const PER_PAGE = 5
 const shortDate = (date) => new Date(date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
 const readTime = (post) => Math.max(1, Math.round(post.html.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length / 200))
 
-function PostCard({ post, featured = false, label, delay = 0 }) {
+function PostCard({ post, delay = 0 }) {
   const to = `/${post.slug}/`
   return (
-    <Reveal as="article" className={`bcard ${featured ? 'is-featured' : ''}`} delay={delay}>
+    <Reveal as="article" className="bpost" delay={delay}>
       {post.cover && (
-        <Link className="bcard-photo" to={to} tabIndex={-1} aria-hidden="true">
-          <Img name={post.cover} sizes={featured ? '(min-width: 1000px) 440px, 92vw' : '(min-width: 1000px) 380px, (min-width: 640px) 46vw, 92vw'} />
-          {label && <span className="bcard-label">{label}</span>}
+        <Link className="bpost-photo" to={to} tabIndex={-1} aria-hidden="true">
+          <Img name={post.cover} sizes="(min-width: 1000px) 300px, (min-width: 700px) 280px, 92vw" />
         </Link>
       )}
-      <div className="bcard-body">
-        <div className="bcard-top">
-          <Link className="bcard-cat" to={`/category/${post.category.slug}/`}>{post.category.name}</Link>
-          <time dateTime={new Date(post.date).toISOString().slice(0, 10)}>{shortDate(post.date)}</time>
+      <div className="bpost-body">
+        <div className="bpost-meta">
+          <Link className="bpost-cat" to={`/category/${post.category.slug}/`}>{post.category.name}</Link>
+          <time dateTime={new Date(post.date).toISOString().slice(0, 10)}><CalendarDays size={14} aria-hidden="true" />{shortDate(post.date)}</time>
+          <span><Clock size={14} aria-hidden="true" />{readTime(post)} min read</span>
         </div>
         <h2><Link to={to}>{post.title}</Link></h2>
-        <p className="bcard-excerpt">{post.excerpt}</p>
-        <div className="bcard-foot">
-          <span><Clock size={15} aria-hidden="true" />{readTime(post)} min read</span>
-          <Link className="bcard-more" to={to} aria-label={`Read: ${post.title}`}>Read article<ArrowUpRight size={16} aria-hidden="true" /></Link>
+        <p className="bpost-excerpt">{post.excerpt}</p>
+        <div className="bpost-foot">
+          <Link className="bpost-author" to={AUTHOR}><i aria-hidden="true">TT</i>{post.author}</Link>
+          <Link className="bpost-more" to={to} aria-label={`Read more: ${post.title}`}>Read more<span><ArrowRight size={16} aria-hidden="true" /></span></Link>
         </div>
       </div>
     </Reveal>
@@ -53,11 +53,10 @@ function PostCard({ post, featured = false, label, delay = 0 }) {
 
 function PagerArrow({ dir, page, pages, linkTo }) {
   const target = dir === 'prev' ? page - 1 : page + 1
-  const inner = dir === 'prev'
-    ? <><ArrowLeft size={18} aria-hidden="true" /><span>Previous</span></>
-    : <><span>Next</span><ArrowRight size={18} aria-hidden="true" /></>
-  if (target < 1 || target > pages) return <span className={`pager-arrow ${dir}`} aria-disabled="true">{inner}</span>
-  return <Link className={`pager-arrow ${dir}`} to={linkTo(target)} rel={dir} aria-label={dir === 'prev' ? 'Previous page' : 'Next page'}>{inner}</Link>
+  const label = dir === 'prev' ? 'Previous page' : 'Next page'
+  const icon = dir === 'prev' ? <ArrowLeft size={18} aria-hidden="true" /> : <ArrowRight size={18} aria-hidden="true" />
+  if (target < 1 || target > pages) return <span className={`pager-arrow ${dir}`} aria-disabled="true" title={label}>{icon}</span>
+  return <Link className={`pager-arrow ${dir}`} to={linkTo(target)} rel={dir} aria-label={label} title={label}>{icon}</Link>
 }
 
 function Pager({ page, pages, linkTo }) {
@@ -152,24 +151,18 @@ function Listing({ title, trail, items, empty, sidebar = true }) {
       <PageBanner title={title} trail={trail} />
       <div className={`wrap blog ${sidebar ? '' : 'no-side'}`}>
         <div className="blog-main" ref={topRef}>
-          {items.length > 0 && (
-            <div className="blog-bar">
-              <p className="blog-count" aria-live="polite">Showing <strong>{first === last ? first : `${first}–${last}`}</strong> of <strong>{items.length}</strong> {items.length === 1 ? 'post' : 'posts'}</p>
-              {pages > 1 && <p className="blog-page">Page <strong>{page}</strong> of {pages}</p>}
-            </div>
-          )}
           {shown.length > 0 && (
-            <div className="blog-feed">
-              <PostCard key={shown[0].slug} post={shown[0]} featured label={page === 1 && items === posts ? 'Latest' : undefined} />
-              {shown.length > 1 && (
-                <div className="bcards">
-                  {shown.slice(1).map((p, i) => <PostCard key={p.slug} post={p} delay={(i % 2) * 80} />)}
-                </div>
-              )}
+            <div className="bposts">
+              {shown.map((p, i) => <PostCard key={p.slug} post={p} delay={Math.min(i, 2) * 70} />)}
             </div>
           )}
           {!items.length && <p className="lead blog-none">{empty}</p>}
-          <Pager page={page} pages={pages} linkTo={linkTo} />
+          {items.length > 0 && (
+            <div className="blog-foot">
+              <p className="blog-count" aria-live="polite">Showing <strong>{first === last ? first : `${first}–${last}`}</strong> of <strong>{items.length}</strong> {items.length === 1 ? 'post' : 'posts'}</p>
+              <Pager page={page} pages={pages} linkTo={linkTo} />
+            </div>
+          )}
         </div>
         {sidebar && <Sidebar />}
       </div>
