@@ -213,7 +213,7 @@ function ContactPage() {
           <div className="contact-details">
             <div className="contact-info-list">
               <a href="mailto:info@tellytox.com"><span><Mail size={18} /></span><div><strong>info@tellytox.com</strong></div></a>
-              <a href="tel:+17869364891"><span><Phone size={18} /></span><div><strong>+1 (786) 936-4891</strong><strong>+6 (142) 020-5714</strong></div></a>
+              <a href="tel:+17869364891"><span><Phone size={18} /></span><div><strong>+1 (786) 936-4891</strong></div></a>
               <div><span><MapPin size={18} /></span><div><strong>7901 4th St N # 19973</strong><strong>St.Petersburg, FL 33702</strong></div></div>
             </div>
           </div>

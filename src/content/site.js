@@ -6,7 +6,6 @@ export const contact = {
   address: ['7901 4th St N # 19973,', 'St.Petersburg, FL 33702'],
   phones: [
     { label: '+1 (786) 936-4891', href: 'tel:+17869364891' },
-    { label: '+6 (142) 020-5714', href: 'tel:+61420205714' },
   ],
   email: 'info@tellytox.com',
 }
