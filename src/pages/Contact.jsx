@@ -1,5 +1,5 @@
 import { Mail, MapPin, Phone } from 'lucide-react'
-import { ContactForm } from '../components/Forms'
+import ContactPageForm from '../components/ContactPageForm'
 import Seo from '../components/Seo'
 import { PageBanner, Reveal, Tag } from '../components/ui'
 import { contact } from '../content/site'
@@ -22,7 +22,7 @@ export default function Contact() {
           </Reveal>
           <Reveal className="panel" delay={120}>
             <h2>Get in touch!</h2>
-            <ContactForm />
+            <ContactPageForm />
           </Reveal>
         </div>
       </section>

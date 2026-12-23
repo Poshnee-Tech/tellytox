@@ -254,3 +254,10 @@ a.pager-arrow.next:hover { transform: translateX(3px); }
   .svc-cards:is(.n3, .n5) li:last-child { grid-column: 1 / -1; }
 }
 .blog-empty { padding: clamp(64px, 9vw, 120px) var(--gutter) 24px; text-align: center; }
+
+/* Contact form: email check */
+.field-checked { display: grid; gap: 7px; }
+.field-checked input[aria-invalid='true'] { border-color: #b3261e; }
+.field-checked input[aria-invalid='true']:focus { box-shadow: 0 0 0 4px rgb(179 38 30 / .14); }
+.field-error { margin: 0; color: #b3261e; font-size: .9375rem; line-height: 1.5; }
+.field-error:empty { display: none; }
