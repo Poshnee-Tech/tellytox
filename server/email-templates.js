@@ -1,11 +1,11 @@
-import { readFileSync } from 'node:fs'
 import { SITE_NAME, SITE_URL, contact } from '../src/content/site.js'
+import { LOGO_PNG } from './email-logo.js'
 
 // Email apps ignore most modern CSS, so the layout is tables with inline styles.
 // The logo travels inside the email (cid:), so it needs no public image URL.
 const LOGO = {
   filename: 'telly-tox-logo.png',
-  content: readFileSync(new URL('./email-logo.png', import.meta.url)),
+  content: LOGO_PNG,
   contentType: 'image/png',
   contentDisposition: 'inline',
   cid: 'logo@tellytox',

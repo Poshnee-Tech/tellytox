@@ -1,4 +1,5 @@
-import { startReplies, submitContact } from './contact.js'
+import { submitContact } from './contact.js'
+import { startReplies, trackEnquiry } from './reply-relay.js'
 
 const MAX_BODY = 20_000
 
@@ -30,7 +31,7 @@ export function contactApi(env) {
       } catch {
         return send(400, { error: 'Invalid request.' })
       }
-      const { status, body } = await submitContact(data, { env, ip: req.socket.remoteAddress })
+      const { status, body } = await submitContact(data, { env, ip: req.socket.remoteAddress, track: trackEnquiry })
       send(status, body)
     } catch (error) {
       console.error('[contact]', error)

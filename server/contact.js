@@ -3,7 +3,6 @@ import { emailProblem } from '../src/lib/email.js'
 import { acceptsMail } from './email-domain.js'
 import { adminEmail, confirmationEmail } from './email-templates.js'
 import { createGmailTransport } from './gmail-transport.js'
-import { startReplyRelay, trackEnquiry } from './reply-relay.js'
 
 // Server-side only. Never import this from src/: it handles the Gmail credentials.
 
@@ -29,21 +28,12 @@ function rateLimited(ip) {
 
 let gmail // Reused between requests so its connection can be too.
 
-function getGmail(user, pass) {
+export function getGmail(user, pass) {
   if (gmail?.user !== user || gmail?.pass !== pass) {
     const transport = createGmailTransport({ user, pass })
     gmail = { user, pass, warm: transport.warm, failing: transport.failing, mailer: nodemailer.createTransport(transport) }
   }
   return gmail
-}
-
-/** Watches for the admin's replies; see reply-relay.js. Needs a server that stays on. */
-export function startReplies(env) {
-  const user = env.GMAIL_USER?.trim()
-  const pass = env.GMAIL_APP_PASSWORD?.replace(/\s/g, '')
-  if (!user || !pass) return () => {}
-  const from = env.MAIL_FROM?.trim() || user
-  return startReplyRelay({ user, pass, from, replyTo: from, send: (email) => getGmail(user, pass).mailer.sendMail(email) })
 }
 
 const wait = (ms) => new Promise((resolve) => { setTimeout(resolve, ms) })
@@ -66,9 +56,10 @@ async function deliver(mailer, email, label, retryDelays) {
 /**
  * Validates one submission and answers at once. The emails go out afterwards as
  * `background`, which the host must keep alive until it settles.
+ * `track` is trackEnquiry from reply-relay.js, on servers that run the relay.
  * `{ warm: true }` sends nothing: it only prepares the Gmail connection.
  */
-export async function submitContact(data, { env, ip = 'unknown', transport, retryDelays = [3_000, 15_000] }) {
+export async function submitContact(data, { env, ip = 'unknown', transport, track, retryDelays = [3_000, 15_000] }) {
   const user = env.GMAIL_USER?.trim()
   const pass = env.GMAIL_APP_PASSWORD?.replace(/\s/g, '')
   if (data?.warm === true) {
@@ -101,7 +92,7 @@ export async function submitContact(data, { env, ip = 'unknown', transport, retr
   const mailer = transport ?? gmailAccount.mailer
 
   const sendAdmin = async () => {
-    const sent = await deliver(mailer, adminEmail(entry, from, admin, trackEnquiry(entry, { user, admin })), 'Admin', retryDelays)
+    const sent = await deliver(mailer, adminEmail(entry, from, admin, track?.(entry, { user, admin })), 'Admin', retryDelays)
     // The visitor may already have been thanked, so keep the enquiry recoverable.
     if (!sent) console.error('[contact] UNDELIVERED ENQUIRY:', JSON.stringify(entry))
     return sent

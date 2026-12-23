@@ -2,6 +2,7 @@ import { randomBytes } from 'node:crypto'
 import { ImapFlow } from 'imapflow'
 import PostalMime from 'postal-mime'
 import { cleanReply } from './clean-reply.js'
+import { getGmail } from './contact.js'
 import { replyEmail } from './email-templates.js'
 
 /*
@@ -58,8 +59,7 @@ async function findVisitor(client, id) {
   return value ? JSON.parse(Buffer.from(value, 'base64url').toString('utf8')) : null
 }
 
-/** Starts watching. Returns a function that stops it. */
-export function startReplyRelay({ user, pass, from, replyTo, send }) {
+function startReplyRelay({ user, pass, from, replyTo, send }) {
   const handled = new Set()
   let client
   let timer
@@ -167,4 +167,13 @@ export function startReplyRelay({ user, pass, from, replyTo, send }) {
     clearTimeout(retry)
     client.close()
   }
+}
+
+/** Watches for the admin's replies; returns a function that stops it. Needs a server that stays on. */
+export function startReplies(env) {
+  const user = env.GMAIL_USER?.trim()
+  const pass = env.GMAIL_APP_PASSWORD?.replace(/\s/g, '')
+  if (!user || !pass) return () => {}
+  const from = env.MAIL_FROM?.trim() || user
+  return startReplyRelay({ user, pass, from, replyTo: from, send: (email) => getGmail(user, pass).mailer.sendMail(email) })
 }
