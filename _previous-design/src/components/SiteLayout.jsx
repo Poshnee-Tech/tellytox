@@ -112,7 +112,7 @@ function SiteFooter() {
         </div>
       </div>
       <div className="container footer-bottom">
-        <span>Copyright 2025 Telly Tox BPO. All Rights Reserved.</span>
+        <span>Copyright 2026 Telly Tox BPO. All Rights Reserved.</span>
         <div>
           <Link to="/terms-conditions/">Terms &amp; Conditions</Link>
           <Link to="/privacy-policy/">Privacy Policy</Link>

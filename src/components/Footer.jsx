@@ -50,7 +50,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="footer-end">
-          <p>Copyright 2025 Telly Tox BPO. All Rights Reserved.</p>
+          <p>Copyright 2026 Telly Tox BPO. All Rights Reserved.</p>
           <p><Link to="/terms-conditions/">Terms &amp; Conditions</Link><Link to="/privacy-policy/">Privacy Policy</Link></p>
         </div>
       </div>
