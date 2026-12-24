@@ -4,16 +4,6 @@ import { contact } from '../content/site'
 import { emailProblem } from '../lib/email'
 import { Field } from './Forms'
 
-const post = (data) => fetch('/api/contact/', {
-  method: 'POST',
-  headers: { 'Content-Type': 'application/json' },
-  body: JSON.stringify(data),
-  signal: AbortSignal.timeout(60_000),
-})
-
-// Connects the server to Gmail while the visitor types, so sending is quick.
-const prepare = () => { post({ warm: true }).catch(() => {}) }
-
 const FAILED = 'We could not send your message right now.'
 
 /** Email field that explains a mistake below the input and blocks submitting it. */
@@ -55,28 +45,27 @@ export default function ContactPageForm() {
     const form = event.currentTarget
     setState({ status: 'sending' })
     try {
-      const response = await post(Object.fromEntries(new FormData(form)))
+      const response = await fetch('/api/contact/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        signal: AbortSignal.timeout(30_000),
+      })
       const result = await response.json()
-      if (result.field === 'Email') {
-        // Shows the server's reason below the field, through its onInvalid.
-        setState({ status: 'idle' })
-        form.elements.Email.setCustomValidity(result.error)
-        form.elements.Email.reportValidity()
-        return
-      }
       if (!response.ok || !result.ok) {
         setState({ status: 'error', error: result.error || FAILED })
         return
       }
       form.reset()
       setState({ status: 'sent' })
-    } catch {
+    } catch (error) {
+      console.error('Contact form:', error)
       setState({ status: 'error', error: FAILED })
     }
   }
 
   return (
-    <form className="form" onSubmit={onSubmit} onFocus={prepare} aria-busy={sending}>
+    <form className="form" onSubmit={onSubmit} aria-busy={sending}>
       <Field label="Your Name*" name="Name" placeholder="Andrew Davis Kino...." required maxLength={400} autoComplete="name" />
       <EmailField />
       <Field label="Message*" name="Message" as="textarea" rows={6} placeholder="Let tell us about your projects" required maxLength={2000} />
@@ -86,7 +75,7 @@ export default function ContactPageForm() {
       </button>
       <p className="form-note" role="status">
         {sending && 'Sending your message…'}
-        {state.status === 'sent' && 'Thank you! We’ve received your message. A confirmation email is on its way to you.'}
+        {state.status === 'sent' && 'Thank you! Your message has been sent. We will reply to you by email.'}
         {state.status === 'error' && <>{state.error} You can also write to <a href={`mailto:${contact.email}`}>{contact.email}</a>.</>}
       </p>
     </form>

@@ -15,15 +15,10 @@
   "dependencies": {
     "@fontsource-variable/red-hat-display": "^5.3.1",
     "@fontsource-variable/red-hat-text": "^5.3.1",
-    "@vercel/functions": "^4.0.7",
-    "imapflow": "^2.15.1",
     "lucide-react": "^1.95.0",
-    "nodemailer": "^11.1.0",
-    "postal-mime": "^4.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.8",
-    "sanitize-html": "^2.19.0"
+    "react-router-dom": "^7.18.8"
   },
   "devDependencies": {
     "@types/react": "^19.3.4",

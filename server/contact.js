@@ -1,14 +1,12 @@
-import nodemailer from 'nodemailer'
 import { emailProblem } from '../src/lib/email.js'
-import { acceptsMail } from './email-domain.js'
-import { adminEmail, confirmationEmail } from './email-templates.js'
-import { createGmailTransport } from './gmail-transport.js'
 
-// Server-side only. Never import this from src/: it handles the Gmail credentials.
+// Server-side only, so the EmailJS keys never reach the browser. Never import this from src/.
 
+const ENDPOINT = 'https://api.emailjs.com/api/v1.0/email/send'
 const LIMITS = { name: 400, email: 254, message: 2000 }
 const WINDOW_MS = 10 * 60 * 1000
 const MAX_PER_WINDOW = 10
+const FAILED = 'We could not send your message right now.'
 const recent = new Map()
 
 const reply = (status, body) => ({ status, body })
@@ -26,84 +24,54 @@ function rateLimited(ip) {
   return false
 }
 
-let gmail // Reused between requests so its connection can be too.
-
-export function getGmail(user, pass) {
-  if (gmail?.user !== user || gmail?.pass !== pass) {
-    const transport = createGmailTransport({ user, pass })
-    gmail = { user, pass, warm: transport.warm, failing: transport.failing, mailer: nodemailer.createTransport(transport) }
-  }
-  return gmail
-}
-
-const wait = (ms) => new Promise((resolve) => { setTimeout(resolve, ms) })
-
-/** Sends one email, retrying temporary failures. Resolves to whether it was sent. */
-async function deliver(mailer, email, label, retryDelays) {
-  for (let attempt = 0; ; attempt++) {
-    try {
-      await mailer.sendMail(email)
-      return true
-    } catch (error) {
-      console.error(`[contact] ${label} email failed (attempt ${attempt + 1}):`, error.code, error.message)
-      const permanent = error.code === 'EAUTH' || error.responseCode >= 500
-      if (permanent || attempt >= retryDelays.length) return false
-      await wait(retryDelays[attempt])
-    }
-  }
-}
-
-/**
- * Validates one submission and answers at once. The emails go out afterwards as
- * `background`, which the host must keep alive until it settles.
- * `track` is trackEnquiry from reply-relay.js, on servers that run the relay.
- * `{ warm: true }` sends nothing: it only prepares the Gmail connection.
- */
-export async function submitContact(data, { env, ip = 'unknown', transport, track, retryDelays = [3_000, 15_000] }) {
-  const user = env.GMAIL_USER?.trim()
-  const pass = env.GMAIL_APP_PASSWORD?.replace(/\s/g, '')
-  if (data?.warm === true) {
-    return { ...reply(200, { ok: true }), background: user && pass && !transport ? getGmail(user, pass).warm() : undefined }
-  }
-
+/** Checks one Contact page submission and sends it through EmailJS. */
+export async function submitContact(data, { env, ip = 'unknown', request = fetch }) {
   const field = (key) => (typeof data?.[key] === 'string' ? data[key].trim() : '')
   const entry = { name: field('Name').replace(/\s+/g, ' '), email: field('Email'), message: field('Message') }
 
   if (!entry.name || !entry.email || !entry.message) return reply(400, { error: 'Please fill in your name, email and message.' })
   const problem = emailProblem(entry.email)
-  if (problem) return reply(400, { error: problem, field: 'Email' })
+  if (problem) return reply(400, { error: problem })
   if (Object.keys(LIMITS).some((key) => entry[key].length > LIMITS[key])) return reply(400, { error: 'Your message is too long. Please shorten it and try again.' })
 
-  const admin = env.CONTACT_TO?.trim() || user
-  // A company address set up in Gmail under "Send mail as". Visitors then see and
-  // reply to it; without it they see the Gmail account.
-  const company = env.MAIL_FROM?.trim()
-  const from = company || user
-  if (!user || !pass) {
-    console.error('[contact] GMAIL_USER and GMAIL_APP_PASSWORD must be set (see README.md).')
-    return reply(503, { error: 'We could not send your message right now.' })
+  const { EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, EMAILJS_PUBLIC_KEY, EMAILJS_PRIVATE_KEY, CONTACT_TO } = env
+  if (!EMAILJS_SERVICE_ID || !EMAILJS_TEMPLATE_ID || !EMAILJS_PUBLIC_KEY) {
+    console.error('[contact] The EMAILJS_ settings are missing (see .env.example).')
+    return reply(503, { error: FAILED })
   }
   if (rateLimited(ip)) return reply(429, { error: 'Too many messages sent. Please try again in a few minutes.' })
-  if (!await acceptsMail(entry.email.split('@').pop())) {
-    return reply(400, { error: 'This email address cannot receive email. Please check the part after the @.', field: 'Email' })
-  }
 
-  const gmailAccount = transport ? null : getGmail(user, pass)
-  const mailer = transport ?? gmailAccount.mailer
-
-  const sendAdmin = async () => {
-    const sent = await deliver(mailer, adminEmail(entry, from, admin, track?.(entry, { user, admin })), 'Admin', retryDelays)
-    // The visitor may already have been thanked, so keep the enquiry recoverable.
-    if (!sent) console.error('[contact] UNDELIVERED ENQUIRY:', JSON.stringify(entry))
-    return sent
+  const subject = `Website enquiry from ${entry.name.slice(0, 80)}`
+  try {
+    const response = await request(ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        service_id: EMAILJS_SERVICE_ID,
+        template_id: EMAILJS_TEMPLATE_ID,
+        user_id: EMAILJS_PUBLIC_KEY,
+        accessToken: EMAILJS_PRIVATE_KEY || undefined,
+        // The EmailJS template decides which of these appear in the email, so the
+        // usual names for each value are all provided.
+        template_params: {
+          name: entry.name,
+          from_name: entry.name,
+          email: entry.email,
+          from_email: entry.email,
+          reply_to: entry.email,
+          subject,
+          title: subject,
+          message: entry.message,
+          to_email: CONTACT_TO,
+          time: new Date().toUTCString(),
+        },
+      }),
+      signal: AbortSignal.timeout(20_000),
+    })
+    if (response.ok) return reply(200, { ok: true })
+    console.error('[contact] EmailJS refused the email:', response.status, await response.text())
+  } catch (error) {
+    console.error('[contact] Could not reach EmailJS:', error.message)
   }
-  const sendConfirmation = () => deliver(mailer, confirmationEmail(entry, from, company || admin), 'Confirmation', retryDelays)
-
-  // If Gmail is known to be failing, find out before thanking the visitor.
-  if (gmailAccount?.failing()) {
-    if (!await sendAdmin()) return reply(502, { error: 'We could not send your message right now.' })
-    return { ...reply(200, { ok: true }), background: sendConfirmation() }
-  }
-  const background = sendAdmin().then((sent) => sent && sendConfirmation())
-  return { ...reply(200, { ok: true }), background }
+  return reply(502, { error: FAILED })
 }

@@ -1,10 +1,6 @@
 import { submitContact } from './contact.js'
-import { startReplies, trackEnquiry } from './reply-relay.js'
 
 const MAX_BODY = 20_000
-
-// Vite reloads this module when it restarts, so the running watcher is kept globally.
-const WATCHER = Symbol.for('tellytox.replies')
 
 /** Serves POST /api/contact/ from `npm run dev` and `npm run preview`. */
 export function contactApi(env) {
@@ -31,7 +27,7 @@ export function contactApi(env) {
       } catch {
         return send(400, { error: 'Invalid request.' })
       }
-      const { status, body } = await submitContact(data, { env, ip: req.socket.remoteAddress, track: trackEnquiry })
+      const { status, body } = await submitContact(data, { env, ip: req.socket.remoteAddress })
       send(status, body)
     } catch (error) {
       console.error('[contact]', error)
@@ -39,10 +35,5 @@ export function contactApi(env) {
     }
   }
   const attach = (server) => { server.middlewares.use('/api/contact', handle) }
-  const attachWithReplies = (server) => {
-    attach(server)
-    globalThis[WATCHER]?.()
-    globalThis[WATCHER] = startReplies(env)
-  }
-  return { name: 'contact-api', configureServer: attachWithReplies, configurePreviewServer: attachWithReplies }
+  return { name: 'contact-api', configureServer: attach, configurePreviewServer: attach }
 }
